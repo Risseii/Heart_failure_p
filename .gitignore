@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# CatBoost (carpeta de registros)
+catboost_info/
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
